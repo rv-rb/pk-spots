@@ -1,0 +1,2 @@
+# pk-spots
+usedinfetch
